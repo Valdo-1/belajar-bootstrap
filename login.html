@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap</title>
+    <link rel="stylesheet" href="assets/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        /* ukuran MOBILE(HP) */
+        @media (max-width: 600px) {
+            .address h1 {
+                font-size: 15px;
+            }
+
+            .address p {
+                font-size: 10px;
+            }
+        }
+
+        .thumb-fixed {
+            height: 220px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+    <div class="container bg-white">
+
+        <!-- Header logo & alamat -->
+        <div class="row py-2 text-start align-items-center">
+            <div class="col-2">
+                <img class="img-fluid rounded-circle" src="assets/image/ppkd.jpeg" width="118" alt="">
+            </div>
+            <div class="col-8 text-center address">
+                <h1 class="fw-bold">PPKD JAKARTA PUSAT</h1>
+                <p class="text-muted">Jl. Karet Pasar Baru Barat V No. 23, Karet Tengsin, Kecamatan Tanah Abang, Jakarta
+                    Pusat, 10250</p>
+            </div>
+            <div class="col-2">
+                <img class="img-fluid rounded-circle" src="assets/image/DKI.jpeg" width="118" alt="">
+            </div>
+        </div>
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg bg-dark bg-opacity-50 rounded sticky-top">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold text-light" href="#"><i class="bi bi-book-half"></i>PPKD Jakarta
+                    Pusat</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link text-light active" aria-current="page" href="index (1).html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="login.html">Login</a>
+
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">About
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <marquee class="text-primary text-opacity-75 fw-semibold" behavior="scroll" direction="right">PPKD JP
+            </marquee>
+        <form>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputPassword1" class="form-label">Password</label>
+                <input type="password" class="form-control" id="exampleInputPassword1">
+            </div>
+            <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                <label class="form-check-label" for="exampleCheck1">Check me out</label>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+            <!-- Footer -->
+    <footer class="bg-primary py-4 text-center text-light mt-4">
+        <p class="mb-0">&copy; 2026 PPKD Jakarta Pusat. Seluruh hak cipta dilindungi.</p>
+    </footer>
+    </div>
+    </html>
+</body>
